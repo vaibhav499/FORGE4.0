@@ -1,4 +1,4 @@
-import os
+GEMINI_API_KEYimport os
 import json
 import streamlit as st
 from dotenv import load_dotenv
@@ -6,11 +6,11 @@ from google import genai
 
 load_dotenv()
 
-API_KEY = os.getenv("AIzaSyDwBy_RxnfuiRD8lg-nLHlOdvWz-dI6mIY")
+API_KEY = os.getenv("GEMINI_API_KEY")
 
 if not API_KEY:
     try:
-        API_KEY = st.secrets["AIzaSyDwBy_RxnfuiRD8lg-nLHlOdvWz-dI6mIY"]
+        API_KEY = st.secrets["GEMINI_API_KEY"]
     except Exception:
         API_KEY = None
 
