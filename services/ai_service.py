@@ -1,18 +1,26 @@
 import os
 import json
+import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 
 load_dotenv()
 
-API_KEY = os.getenv("GEMINI_API_KEY")
+API_KEY = os.getenv("AIzaSyDwBy_RxnfuiRD8lg-nLHlOdvWz-dI6mIY")
 
 if not API_KEY:
-    raise ValueError("GEMINI_API_KEY is not set in the .env file.")
+    try:
+        API_KEY = st.secrets["AIzaSyDwBy_RxnfuiRD8lg-nLHlOdvWz-dI6mIY"]
+    except Exception:
+        API_KEY = None
+
+if not API_KEY:
+    raise ValueError("GEMINI_API_KEY is not configured.")
 
 client = genai.Client(api_key=API_KEY)
 
 MODEL_NAME = "gemini-3.6-flash"
+
 
 def generate_response(prompt: str, context=None) -> str:
 
