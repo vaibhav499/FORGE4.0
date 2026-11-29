@@ -1,0 +1,78 @@
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ==============================
+# VIRTUAL ENVIRONMENTS
+# ==============================
+venv/
+env/
+.venv/
+forge_env/
+
+# ==============================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==============================
+.env
+.env.*
+!.env.example
+
+# API keys and credentials
+secrets.toml
+serviceAccountKey.json
+firebase-service-account.json
+*serviceAccount*.json
+
+# ==============================
+# FIREBASE
+# ==============================
+.firebase/
+firebase-debug.log
+
+# ==============================
+# IDE / EDITOR
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# MACOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# LOGS
+# ==============================
+*.log
+logs/
+
+# ==============================
+# TESTING / COVERAGE
+# ==============================
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# PLAYWRIGHT / BROWSER TESTS
+# ==============================
+test-results/
+playwright-report/
+blob-report/
+
+# ==============================
+# TEMPORARY / BACKUP FILES
+# ==============================
+*.tmp
+*.bak
+*.old
+*.orig
+*~
